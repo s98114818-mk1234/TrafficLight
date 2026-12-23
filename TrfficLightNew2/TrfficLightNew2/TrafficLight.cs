@@ -25,6 +25,7 @@ namespace TrfficLightNew2
         private void btn1Start_Click(object sender, EventArgs e)
         {
             timer1.Start();
+
         }
 
         private void btn2stop_Click(object sender, EventArgs e)
