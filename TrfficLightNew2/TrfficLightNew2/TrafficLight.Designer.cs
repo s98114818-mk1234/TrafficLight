@@ -1,6 +1,6 @@
 ﻿namespace TrfficLightNew2
 {
-    partial class Form1
+    partial class TrafficLight
     {
         /// <summary>
         /// Required designer variable.
